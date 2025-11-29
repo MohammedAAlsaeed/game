@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodger Game</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dodger Game</h1>
+
+        <div class="hud">
+            <div>Score: <span id="score">0</span></div>
+            <div>Best: <span id="bestScore">0</span></div>
+        </div>
+
+        <canvas id="game" width="400" height="600"></canvas>
+
+        <div class="controls">
+            <p>Use ⬅️➡️ (أو A / D) للتحرك</p>
+            <button id="startBtn">Start / Restart</button>
+        </div>
+
+        <div id="gameOverMessage" class="game-over hidden">
+            <h2>Game Over</h2>
+            <p>Your Score: <span id="finalScore">0</span></p>
+            <p>Press the button to play again</p>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
